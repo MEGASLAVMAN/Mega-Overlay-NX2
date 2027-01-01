@@ -24,7 +24,7 @@ Overlay para o Switch 2 com kaiHEN: segure o **C** e um painel aparece à esquer
 
 **Limites**
 - FPS e RAM não aparecem em todos os programas.
-- Precisa do plugin [Grok NX 2](https://github.com/MEGASLAVMAN/Grok-NX-2) (porta 8765) adaptado ao kaiHEN 1.0.0; a versão publicada pode estar atrás.
+- Precisa do plugin [Grok NX 2](https://github.com/MEGASLAVMAN/Grok-NX-2) (porta 8765) [1.0.1](https://github.com/MEGASLAVMAN/Grok-NX-2/releases/tag/v1.0.1) ou mais novo.
 - As abas de conversa só funcionam com a ponte do PC ligada e as suas próprias contas.
 - Use por sua conta e risco. Nunca use cheats em partidas online.
 
